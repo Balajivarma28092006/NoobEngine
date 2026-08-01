@@ -9,12 +9,13 @@ void Engine::Run(){
         physics.Update(scene, dt);
 
         BeginDrawing();
-        DrawFPS(10, 10);
         ClearBackground(BLACK);
+        DrawFPS(10, 10);
         
         renderer.Draw(scene);
+        rlImGuiBegin();
         editor.Draw(scene);
-
+        rlImGuiEnd();
         EndDrawing();
     }
 }

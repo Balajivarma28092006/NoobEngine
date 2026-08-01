@@ -9,7 +9,7 @@
 // the scene have whatever entites int the screen
 class Scene {
 public:
-    void SpawnEntity(ShapeType shape);
+    void SpawnEntity(RenderComponent renderConfig);
     void RemoveEntity();
     int GetSceneHeight() const;
     int GetSceneWidth() const;

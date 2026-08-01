@@ -8,6 +8,6 @@
 class Renderer{
 public:
 
-    void Draw(Scene& scene);
+    void Draw( Scene& scene);
     void Update(Scene& Scene, float dt);
 };

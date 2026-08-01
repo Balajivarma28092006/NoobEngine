@@ -4,11 +4,9 @@
 
 class Physics{
 public:
-    Physics(Scene& scene);
+    Physics (Scene &sceneRef);
     void Update(Scene& scene, float dt);
 private:
     Scene& scene;
-    // for now only circles
-    void ResolveCircleCollisions(Scene& scene);
-    float Vector2Length(Vector2 diff);
+    void ResolveCollisions(Scene& scene);
 };
